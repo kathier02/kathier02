@@ -26,7 +26,7 @@ about learning new technologies and improving **full stack development skills**.
 # <h3> 🌐 Connect With Me <h3>
 
 <p>
-  <a href="www.linkedin.com/in/kathier-eshwar-1b25a8342">
+  <a href="http://www.linkedin.com/in/kathier-eshwar-1b25a8342/">
     <img src="https://img.shields.io/badge/LinkedIn-Professional-blue?style=for-the-badge&logo=linkedin" />
   </a>
   
